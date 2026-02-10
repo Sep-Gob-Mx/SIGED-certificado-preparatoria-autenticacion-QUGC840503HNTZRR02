@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-QUGC840503HNTZRR02
+QUGC840503HNTZRR02
